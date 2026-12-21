@@ -141,7 +141,7 @@ The Power BI dashboard includes:
 - Category
 - Interactive filters and slicers
 
-![Dashboard Preview](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ---
 
