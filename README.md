@@ -147,36 +147,41 @@ The Power BI dashboard includes:
 
 ## ▶️ How to Run
 
-**1. Clone the repository**
+## How to Run This Project
+
+1. Clone the repository:
+
 ```bash
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
+git clone https://github.com/vickyprasad952-lgtm/Customer-Behavior-Analysis.git
+cd Customer-Behavior-Analysis
 ```
-
-**2. Install dependencies**
+2. Install the required Python libraries:
 ```bash
-pip install -r requirements.txt
+pip install pandas sqlalchemy psycopg2-binary notebook
 ```
+3. Create a PostgreSQL database named `customer_behavior`.
 
-**3. Run the Python analysis**
-```bash
-jupyter notebook notebooks/analysis.ipynb
-```
+4. Open `Customer Behavior Analysis.ipynb`, enter your own PostgreSQL username and password, and run all cells. This cleans the data and loads it into the `customers` table.
 
-**4. Run the SQL queries**
-- Create a database in PostgreSQL / MySQL / SQL Server
-- Import the cleaned data from `data/cleaned_data.csv`
-- Execute the scripts in `sql/queries.sql`
+5. Run the queries in `Customer Behavior Analysis Queries.sql` using pgAdmin.
 
-**5. Open the dashboard**
-- Open `dashboard/project.pbix` in Power BI Desktop
+6. Open the dashboard in Power BI Desktop:
+   - `Customer Behavior Dashbord.pbix`
+  
+---
+<h2><a class="anchor" id="final-recommendations"></a>Final Recommendations</h2>
+
+- Boost Subscriptions: Offer free shipping and special benefits to attract more subscribers.
+- Customer Loyalty Programs: Reward regular customers to encourage repeat purchases.
+- Review Discount Strategy: Balance sales boosts with margin control.
+- Product Promotion: Promote top-rated and best-selling products to increase sales.
+- Targeted Marketing: Focus efforts on high-revenue age groups and express-shipping users.
 
 ---
+<h2><a class="anchor" id="author--contact"></a>Author & Contact</h2>
 
----
-
-## 👤 Author
-
-**[Your Name]**
-📧 [your.email@example.com] | 🔗 [LinkedIn](https://linkedin.com/in/your-profile) | 💻 [GitHub](https://github.com/your-username)
-
+**Vicky Prasad**  
+Data Analyst  
+📧[Email]: vickyprasad952@gmail.com  
+🔗[LinkedIn]: www.linkedin.com/in/prasad-vicky
+🔗[GitHub]: https://github.com/vickyprasad952-lgtm
