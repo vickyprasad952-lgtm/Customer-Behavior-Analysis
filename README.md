@@ -133,7 +133,7 @@ consumer-shopping-behavior-analysis/
 
 ---
 
-## 📈 Dashboard
+<h2><a class="anchor" id="dashboard"></a>📈 Dashboard</h2>
 
 The Power BI dashboard includes:
 - KPI cards (total customer, average purchase amt, average review rating)
@@ -142,7 +142,6 @@ The Power BI dashboard includes:
 - Interactive filters and slicers
 
 ![Dashboard](dashboard.png)
-
 ---
 
 ## ▶️ How to Run
