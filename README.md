@@ -145,8 +145,6 @@ The Power BI dashboard includes:
 
 ---
 
----
-
 ## ▶️ How to Run
 
 **1. Clone the repository**
