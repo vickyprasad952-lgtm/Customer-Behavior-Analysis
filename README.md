@@ -53,7 +53,7 @@ This project analyzes customer shopping behavior, spending, and product preferen
 
 ---
 
-<h2><a class="anchor" id="tools--technologies"></a>🛠️ Tools & Technologies</h2>
+<h2><a class="anchor" id="tools--technologies"></a>Tools & Technologies</h2>
 
 | Purpose | Tools |
 |---------|-------|
