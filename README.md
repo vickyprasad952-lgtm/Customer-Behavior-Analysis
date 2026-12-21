@@ -1,9 +1,9 @@
-# 📊 Consumer Shopping Behavior Analysis – Retail & Customer Insights
+# Consumer Shopping Behavior Analysis – Retail & Customer Insights
 
 > Analyzing consumer purchasing patterns, customer preferences, and shopping trends to support data-driven business decisions using Python, PostgreSQL, and Power BI.
 
 ---
-## 📌 Table of Contents
+## Table of Contents
 - <a href="#overview">Overview</a>
 - <a href="#business-problem">Business Problem</a>
 - <a href="#dataset">Dataset</a>
@@ -18,7 +18,7 @@
 - <a href="#author--contact">Author & Contact</a>
 
 
-<h2><a class="anchor" id="overview"></a>🎯 Overview</h2>
+<h2><a class="anchor" id="overview"></a>Overview</h2>
 
 This project analyzes consumer shopping behavior to identify purchasing trends, customer preferences, and sales patterns. Using Python, PostgreSQL, and Power BI, the project delivers business insights to improve customer retention, increase revenue, and support data-driven decisions.
 
@@ -36,7 +36,7 @@ This project analyzes customer shopping behavior, spending, and product preferen
 
 ---
 
-<h2><a class="anchor" id="dataset"></a>📂 Dataset</h2>
+<h2><a class="anchor" id="dataset"></a>Dataset</h2>
 
 | Item | Details |
 |------|---------|
@@ -64,7 +64,7 @@ This project analyzes customer shopping behavior, spending, and product preferen
 | Presentation | PPT|
 ---
 
-<h2><a class="anchor" id="project-structure"></a>📁 Project Structure</h2>
+<h2><a class="anchor" id="project-structure"></a>Project Structure</h2>
 
 ```
 consumer-shopping-behavior-analysis/
@@ -133,7 +133,7 @@ consumer-shopping-behavior-analysis/
 
 ---
 
-<h2><a class="anchor" id="dashboard"></a>📈 Dashboard</h2>
+<h2><a class="anchor" id="dashboard"></a>Dashboard</h2>
 
 The Power BI dashboard includes:
 - KPI cards (total customer, average purchase amt, average review rating)
@@ -143,8 +143,6 @@ The Power BI dashboard includes:
 
 ![Dashboard](dashboard.png)
 ---
-
-## ▶️ How to Run
 
 ## How to Run This Project
 
