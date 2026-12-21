@@ -26,13 +26,12 @@ This project analyzes consumer shopping behavior to identify purchasing trends, 
 
 <h2><a class="anchor" id="business-problem"></a>Business Problem</h2>
 
-This project analyzes customer shopping behavior, spending, and product preferences to identify growth opportunities and improve sales, satisfaction, and retention. This project aims to:
-- Revenue Analysis: Compare sales by gender and age groups.
-- Customer Spending: Analyze spending patterns and discount impact.
-- Product Performance: Identify top-selling and highest-rated products.
-- Subscription Analysis: Understand subscriber spending and repeat purchases.
-- Shopping Patterns: Compare shipping preferences and purchase frequency.
-- Customer Retention: Identify loyal customers and subscription growth opportunities.
+This business project aims to:
+- Understand customer spending and purchasing patterns.
+- Identify top-selling and highly rated products.
+- Analyze discounts and subscription behavior.
+- Improve customer loyalty and retention.
+- Find opportunities to increase sales.
 
 ---
 
@@ -40,16 +39,15 @@ This project analyzes customer shopping behavior, spending, and product preferen
 
 | Item | Details |
 |------|---------|
-| **Source** | public portal |
-| **Size** | 3900 rows × 18 columns |
-| **Format** | .csv |
+| **Source** | Public Data Portal |
+| **Size** | 3900 Rows × 18 Columns |
+| **Format** | CSV |
 
 **Key columns:** 
   - Customer Details: ( Age, gender, location, subscription status.)
   - Purchase Details: (Item, category, amount, season, size, and color.)
   - Shopping Behaviour: (Discounts, promo codes, previous purchases, and purchase frequency.)
   - Customer Feedback: (Review ratings and shipping preferences.)
-
 
 ---
 
@@ -58,7 +56,7 @@ This project analyzes customer shopping behavior, spending, and product preferen
 | Purpose | Tools |
 |---------|-------|
 | Data loading, EDA & cleaning | Python (Pandas, NumPy, Matplotlib, Seaborn) |
-| Querying | SQL – PostgreSQL / MySQL / SQL Server |
+| Querying | SQL – PostgreSQL / MySQL |
 | Visualization | Power BI |
 | Reporting | Word / PDF report |
 | Presentation | PPT|
@@ -108,7 +106,7 @@ consumer-shopping-behavior-analysis/
 - Previous Purchases: 1 to 50 (average 25)
 
 **Outlier Check:**
-- No outliers in age, purchase amount, review rating or previous purchases (IQR rule applied to the report's summary statistics)
+- No significant outliers found in key numerical columns using the IQR method.
 
 **Key Patterns:**
 - Male customers: 68% of all customers
@@ -119,7 +117,6 @@ consumer-shopping-behavior-analysis/
 ---
 <h2><a class="anchor" id="research-questions--key-findings"></a>Research Questions & Key Findings</h2>
 
-- **Revenue by gender:** Men 68%, women 32%.
 - **Revenue by gender:** Men 68%, women 32%.
 - **Discount users spending above average:** 839 customers.
 - **Top-rated product:** Gloves (3.86).
@@ -136,9 +133,9 @@ consumer-shopping-behavior-analysis/
 <h2><a class="anchor" id="dashboard"></a>Dashboard</h2>
 
 The Power BI dashboard includes:
-- KPI cards (total customer, average purchase amt, average review rating)
-- Trend analysis
-- Category
+- KPI cards (Total customer, Average purchase amt, Average review rating)
+- Customer shopping trend analysis
+- Product and category analysis.
 - Interactive filters and slicers
 
 ![Dashboard](dashboard.png)
