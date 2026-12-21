@@ -40,7 +40,7 @@ This business project aims to:
 | Item | Details |
 |------|---------|
 | **Source** | Public Data Portal |
-| **Size** | 3900 Rows × 18 Columns |
+| **Size** | 3900 rows × 18 columns |
 | **Format** | CSV |
 
 **Key columns:** 
