@@ -69,6 +69,7 @@ consumer-shopping-behavior-analysis/
 │
 ├── README.md
 ├── data/
+│    └── business problem statement.pdf
 │    └── customer_shopping_behavior.csv
 ├── notebooks/
 │    └── consumer_behavior_analysis.ipynb
